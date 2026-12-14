@@ -57,6 +57,25 @@
 
 > ملفات الحفظ خارج نطاق التعريب تمامًا.
 
+## لقطات من اللعبة
+
+الصور من داخل اللعبة بعد التعريب. اضغط على أي صورة لعرضها بالحجم الكامل.
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/01-main-menu.webp"><img src="docs/screenshots/01-main-menu.webp" width="420"></a><br><sub>القائمة الرئيسية</sub></td>
+<td align="center" width="50%"><a href="docs/screenshots/02-castle-save.webp"><img src="docs/screenshots/02-castle-save.webp" width="420"></a><br><sub>قلعة الملكة ورسالة الحفظ</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/03-amulets.webp"><img src="docs/screenshots/03-amulets.webp" width="420"></a><br><sub>شاشة التمائم ووصف التميمة</sub></td>
+<td align="center" width="50%"><a href="docs/screenshots/04-raider-shop.webp"><img src="docs/screenshots/04-raider-shop.webp" width="420"></a><br><sub>متجر الناهب وخانة الحلة</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/05-jewel-upgrade.webp"><img src="docs/screenshots/05-jewel-upgrade.webp" width="420"></a><br><sub>ترقية الحلي وتكلفتها</sub></td>
+<td align="center" width="50%"><sub>Well Dweller على Steam — رقم 3699590</sub></td>
+</tr>
+</table>
+
 ## تحذير برامج الحماية
 
 قد تنبّه بعض برامج الحماية من ملف جديد بلا توقيع رقمي. قارن البصمة في `SHA256SUMS.txt`، ولا تعطّل الحماية.
